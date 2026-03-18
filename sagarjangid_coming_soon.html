@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ═══ SEO ═══ -->
+<title>Sagar Jangid | Senior Business Analyst | Product Owner — Portfolio Coming Soon</title>
+<meta name="description" content="Something exceptional is being crafted. Sagar Jangid — Senior Business Analyst specializing in FinTech, E-Commerce & Enterprise. sagarjangid.site launching soon.">
+<meta name="keywords" content="Sagar Jangid, Business Analyst, Senior BA, Portfolio, Jaipur, AIS Technolabs, FinTech, Coming Soon">
+<meta name="author" content="Sagar Jangid">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.sagarjangid.site">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sagarjangid.site">
+<meta property="og:title" content="Sagar Jangid | Senior Business Analyst | Product Owner — Portfolio Coming Soon">
+<meta property="og:description" content="Something exceptional is being crafted. Senior BA specializing in FinTech, E-Commerce & Enterprise solutions.">
+<meta property="og:image" content="https://www.sagarjangid.site/og-preview.jpg">
+<meta property="og:site_name" content="sagarjangid.site">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sagar Jangid | Portfolio Coming Soon">
+<meta name="twitter:description" content="Senior Business Analyst. FinTech · E-Commerce · Enterprise. Something exceptional is being crafted.">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sagar Jangid",
+  "jobTitle": "Senior Business Analyst | Product Owner",
+  "url": "https://www.sagarjangid.site",
+  "email": "Sagarjangid.dev@gmail.com",
+  "telephone": "+91-9057127911",
+  "sameAs": ["https://www.linkedin.com/in/sagar-jangid/"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Jaipur",
+    "addressRegion": "Rajasthan",
+    "addressCountry": "IN"
+  },
+  "description": "Dynamic Business Analyst specializing in BFSI-NBFC, E-Commerce and Enterprise solutions. 5+ years experience."
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════ RESET & VARS ═══════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #06060e;
+  --ink: #eeeef8;
+  --ink2: #7070a0;
+  --ink3: #303050;
+  --acc: #6c5fff;
+  --acc2: #a98fff;
+  --cyan: #38d9f5;
+  --gold: #f5a623;
+  --grn: #10e8a0;
+  --border: rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.14);
+}
+html { height: 100%; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══════════════ CANVAS BG ═══════════════ */
+#bgCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ═══════════════ GRAIN OVERLAY ═══════════════ */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* ═══════════════ LAYOUT ═══════════════ */
+.page {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 0 clamp(20px, 5vw, 80px);
+}
+
+/* ═══════════════ TOP BAR ═══════════════ */
+.topbar {
+  padding: 28px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  animation: fadeDown .8s ease both;
+}
+.logo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: -.02em;
+}
+.logo span { color: var(--acc2); }
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--grn);
+  background: rgba(16,232,160,.08);
+  border: 1px solid rgba(16,232,160,.2);
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+.status-pill::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--grn);
+  animation: pulse-grn 2s infinite;
+  flex-shrink: 0;
+}
+@keyframes pulse-grn {
+  0%,100%{box-shadow:0 0 0 0 rgba(16,232,160,.4)}
+  50%{box-shadow:0 0 0 6px rgba(16,232,160,0)}
+}
+.topbar-links { display: flex; gap: 16px; }
+.topbar-links a {
+  font-size: 13px;
+  color: var(--ink2);
+  text-decoration: none;
+  transition: color .2s;
+}
+.topbar-links a:hover { color: var(--ink); }
+
+/* ═══════════════ MAIN ═══════════════ */
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 0 40px;
+  max-width: 900px;
+}
+
+/* ═══════════════ EYEBROW ═══════════════ */
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--acc2);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+  animation: fadeUp .8s .1s ease both;
+}
+.eyebrow::before {
+  content: '';
+  display: block;
+  width: 24px; height: 1px;
+  background: var(--acc2);
+}
+.eyebrow-tag {
+  padding: 3px 10px;
+  background: rgba(108,95,255,.12);
+  border: 1px solid rgba(108,95,255,.25);
+  border-radius: 20px;
+  font-size: 10px;
+}
+
+/* ═══════════════ HEADLINE ═══════════════ */
+.headline {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(44px, 8vw, 100px);
+  line-height: .92;
+  letter-spacing: -.04em;
+  margin-bottom: 6px;
+  animation: fadeUp .9s .2s ease both;
+}
+.headline .line1 { display: block; color: var(--ink); }
+.headline .line2 {
+  display: block;
+  background: linear-gradient(90deg, var(--acc2), var(--cyan) 60%, var(--gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.headline .line3 {
+  display: block;
+  color: var(--ink3);
+  font-size: .42em;
+  letter-spacing: -.01em;
+  font-weight: 400;
+  font-family: 'DM Sans', sans-serif;
+  margin-top: 16px;
+  -webkit-text-fill-color: var(--ink3);
+}
+
+/* ═══════════════ SUBTEXT ═══════════════ */
+.subtext {
+  font-size: clamp(14px, 1.8vw, 17px);
+  color: var(--ink2);
+  font-weight: 300;
+  line-height: 1.75;
+  max-width: 580px;
+  margin-bottom: 48px;
+  animation: fadeUp .9s .35s ease both;
+}
+.subtext strong { color: var(--ink); font-weight: 500; }
+
+/* ═══════════════ COUNTDOWN ═══════════════ */
+.countdown-wrap {
+  margin-bottom: 48px;
+  animation: fadeUp .9s .45s ease both;
+}
+.countdown-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink3);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.countdown {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.cd-block {
+  text-align: center;
+  position: relative;
+}
+.cd-num {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--border2);
+  border-radius: 12px;
+  padding: 14px 20px;
+  min-width: clamp(72px, 10vw, 96px);
+  display: block;
+  position: relative;
+  overflow: hidden;
+  transition: border-color .3s;
+}
+.cd-num::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--border);
+}
+.cd-num.pulse { border-color: var(--acc2); }
+.cd-unit {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink3);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  margin-top: 7px;
+  display: block;
+}
+.cd-sep {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 46px);
+  color: var(--ink3);
+  margin-bottom: 24px;
+  line-height: 1;
+  padding-bottom: 4px;
+}
+
+/* ═══════════════ EMAIL CAPTURE ═══════════════ */
+.notify-wrap {
+  animation: fadeUp .9s .55s ease both;
+  margin-bottom: 52px;
+}
+.notify-title {
+  font-size: 14px;
+  color: var(--ink2);
+  margin-bottom: 12px;
+  font-weight: 300;
+}
+.notify-title strong { color: var(--ink); font-weight: 500; }
+.notify-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  max-width: 500px;
+}
+.notify-input {
+  flex: 1;
+  min-width: 200px;
+  background: rgba(255,255,255,.04);
+  border: 1px solid var(--border2);
+  border-radius: 10px;
+  padding: 13px 18px;
+  font-size: 14px;
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.notify-input::placeholder { color: var(--ink3); }
+.notify-input:focus {
+  border-color: var(--acc2);
+  box-shadow: 0 0 0 3px rgba(108,95,255,.12);
+}
+.notify-btn {
+  background: var(--acc);
+  color: #fff;
+  border: none;
+  padding: 13px 26px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: background .2s, transform .15s, box-shadow .2s;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.notify-btn:hover {
+  background: #7c72ff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(108,95,255,.35);
+}
+.notify-btn:active { transform: translateY(0); }
+.notify-success {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--grn);
+  padding: 13px 0;
+  animation: fadeUp .4s ease both;
+}
+.notify-success::before { content: '✓'; font-weight: 700; font-size: 16px; }
+
+/* ═══════════════ SKILLS STRIP ═══════════════ */
+.skills-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 52px;
+  animation: fadeUp .9s .65s ease both;
+}
+.skill-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink3);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 11px;
+  transition: border-color .2s, color .2s;
+}
+.skill-chip:hover { border-color: var(--acc2); color: var(--acc2); }
+.skill-chip.lit { border-color: rgba(108,95,255,.3); color: var(--acc2); background: rgba(108,95,255,.06); }
+
+/* ═══════════════ PROGRESS BAR ═══════════════ */
+.progress-wrap {
+  max-width: 500px;
+  width: 100%;
+  animation: fadeUp .9s .7s ease both;
+  margin-bottom: 24px;
+}
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.progress-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink3);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.progress-pct {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--acc2);
+}
+.progress-bar {
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--acc), var(--acc2), var(--cyan));
+  background-size: 200% 100%;
+  animation: progress-load 1.8s 1s ease both, shimmer-move 3s 3s linear infinite;
+  width: 0;
+}
+@keyframes progress-load { from { width: 0 } to { width: 72% } }
+@keyframes shimmer-move { 0%{background-position:0 0} 100%{background-position:200% 0} }
+
+/* ═══════════════ SOCIAL LINKS ═══════════════ */
+.socials {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  animation: fadeUp .9s .75s ease both;
+}
+.soc-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink2);
+  background: rgba(255,255,255,.03);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 9px 16px;
+  text-decoration: none;
+  transition: border-color .2s, color .2s, background .2s;
+  cursor: pointer;
+}
+.soc-btn:hover {
+  border-color: var(--border2);
+  color: var(--ink);
+  background: rgba(255,255,255,.06);
+}
+.soc-icon { font-size: 15px; }
+
+/* ═══════════════ RIGHT COLUMN DECORATION ═══════════════ */
+.deco-panel {
+  position: fixed;
+  right: clamp(20px, 4vw, 60px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 10;
+  animation: fadeIn 1.4s ease both;
+}
+.deco-card {
+  background: rgba(255,255,255,.03);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px 18px;
+  min-width: 180px;
+  transition: border-color .2s, transform .2s;
+}
+.deco-card:hover { border-color: var(--border2); transform: translateX(-4px); }
+.deco-card-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  color: var(--ink3);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.deco-card-val {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+.deco-card-sub {
+  font-size: 11px;
+  color: var(--ink2);
+}
+.deco-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--border);
+}
+.deco-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  padding: 4px 9px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  color: var(--ink3);
+  display: inline-block;
+  margin-right: 4px;
+  margin-bottom: 4px;
+}
+
+/* ═══════════════ BOTTOM BAR ═══════════════ */
+.bottombar {
+  padding: 20px 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  animation: fadeUp .9s .9s ease both;
+}
+.bottombar-left {
+  font-size: 12px;
+  color: var(--ink3);
+  font-family: 'JetBrains Mono', monospace;
+}
+.bottombar-left span { color: var(--ink2); }
+.bottombar-right {
+  display: flex;
+  gap: 16px;
+}
+.bottombar-right a {
+  font-size: 12px;
+  color: var(--ink3);
+  text-decoration: none;
+  transition: color .2s;
+}
+.bottombar-right a:hover { color: var(--ink2); }
+
+/* ═══════════════ FLOATING DOTS (decorative) ═══════════════ */
+.float-dot {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  animation: dot-appear 2s ease forwards;
+}
+@keyframes dot-appear {
+  from { opacity: 0; transform: scale(0); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ═══════════════ CURSOR GLOW ═══════════════ */
+.cursor-glow {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(108,95,255,.08) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  transition: left .12s ease, top .12s ease;
+}
+
+/* ═══════════════ ANIMATED LINE ═══════════════ */
+.line-accent {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--acc), var(--cyan), var(--acc2), transparent);
+  animation: line-scan 4s ease-in-out infinite;
+  z-index: 3;
+}
+@keyframes line-scan {
+  0% { left: -100%; width: 40%; }
+  50% { left: 60%; width: 60%; }
+  100% { left: 120%; width: 40%; }
+}
+
+/* ═══════════════ CORE ANIMATIONS ═══════════════ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ═══════════════ TOAST ═══════════════ */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: rgba(16,16,30,.95);
+  border: 1px solid var(--border2);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--ink);
+  transform: translateY(16px);
+  opacity: 0;
+  transition: all .25s ease;
+  pointer-events: none;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+  max-width: 260px;
+}
+.toast.show { transform: translateY(0); opacity: 1; }
+
+/* ═══════════════ RESPONSIVE ═══════════════ */
+@media (max-width: 1000px) {
+  .deco-panel { display: none; }
+}
+@media (max-width: 640px) {
+  .topbar { flex-wrap: wrap; gap: 12px; }
+  .topbar-links { display: none; }
+  .headline { font-size: clamp(38px, 12vw, 72px); }
+  .countdown { gap: 8px; }
+  .cd-num { padding: 12px 16px; min-width: 64px; font-size: clamp(32px, 8vw, 52px); }
+  .bottombar { flex-direction: column; align-items: flex-start; }
+  .notify-form { flex-direction: column; }
+  .notify-input { min-width: unset; width: 100%; }
+  .notify-btn { width: 100%; justify-content: center; }
+}
+@media (max-width: 400px) {
+  .page { padding: 0 16px; }
+  .cd-num { min-width: 56px; padding: 10px 12px; }
+  .cd-sep { font-size: 24px; }
+}
+</style>
+</head>
+<body>
+
+<canvas id="bgCanvas"></canvas>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="line-accent"></div>
+
+<!-- ═══ DECORATIVE RIGHT PANEL ═══ -->
+<div class="deco-panel">
+  <div class="deco-card">
+    <div class="deco-card-label">Current Role</div>
+    <div class="deco-card-val" style="color:var(--acc2)">Sr. Business Analyst | Product Owner</div>
+    <div class="deco-card-sub">Indus Net Technologies · India</div>
+  </div>
+  <div class="deco-divider"></div>
+  <div class="deco-card">
+    <div class="deco-card-label">Experience</div>
+    <div class="deco-card-val" style="color:var(--cyan)">5+ Years</div>
+    <div class="deco-card-sub">50+ Projects Delivered</div>
+  </div>
+  <div class="deco-divider"></div>
+  <div class="deco-card">
+    <div class="deco-card-label">Domains</div>
+    <div style="margin-top:4px">
+      <span class="deco-tag" style="color:var(--acc2);border-color:rgba(108,95,255,.3)">Bfsi-Nbfc</span>
+      <span class="deco-tag">E-Commerce</span>
+      <span class="deco-tag">Enterprise</span>
+    </div>
+  </div>
+  <div class="deco-divider"></div>
+  <div class="deco-card">
+    <div class="deco-card-label">Based In</div>
+    <div class="deco-card-val" style="font-size:15px;color:var(--gold)">🇮🇳 Jaipur, India</div>
+    <div class="deco-card-sub">Open to Remote</div>
+  </div>
+</div>
+
+<!-- ═══ MAIN PAGE ═══ -->
+<div class="page">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="logo">sagar<span>.</span>jangid</div>
+    <div class="topbar-right">
+      <div class="status-pill">Crafting something exceptional</div>
+      <nav class="topbar-links">
+        <a href="mailto:Sagarjangid.dev@gmail.com">Contact</a>
+        <a href="https://www.linkedin.com/in/sagar-jangid/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- Eyebrow -->
+    <div class="eyebrow">
+      <span>www.sagarjangid.site</span>
+      <span class="eyebrow-tag">Portfolio 2026</span>
+    </div>
+
+    <!-- Headline -->
+    <h1 class="headline">
+      <span class="line1">Something</span>
+      <span class="line2">Exceptional</span>
+      <span class="line3">is being crafted — one requirement at a time.</span>
+    </h1>
+
+    <!-- Subtext -->
+    <p class="subtext">
+      I'm <strong>Sagar Jangid</strong> — a Senior Business Analyst with 5+ years building nbfc, e-commerce, and enterprise systems. My portfolio is in the final stages of development. <strong>Expect case studies, flowcharts, and a chatbot that answers your recruiter questions.</strong>
+    </p>
+
+    <!-- Countdown -->
+    <div class="countdown-wrap">
+      <div class="countdown-label">// Launching in</div>
+      <div class="countdown">
+        <div class="cd-block">
+          <span class="cd-num" id="cd-days">00</span>
+          <span class="cd-unit">Days</span>
+        </div>
+        <div class="cd-sep">:</div>
+        <div class="cd-block">
+          <span class="cd-num" id="cd-hours">00</span>
+          <span class="cd-unit">Hours</span>
+        </div>
+        <div class="cd-sep">:</div>
+        <div class="cd-block">
+          <span class="cd-num" id="cd-mins">00</span>
+          <span class="cd-unit">Mins</span>
+        </div>
+        <div class="cd-sep">:</div>
+        <div class="cd-block">
+          <span class="cd-num" id="cd-secs">00</span>
+          <span class="cd-unit">Secs</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-wrap">
+      <div class="progress-header">
+        <span class="progress-label">// Portfolio build progress</span>
+        <span class="progress-pct" id="progressPct">72%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <!-- Notify -->
+    <div class="notify-wrap">
+      <div class="notify-title"><strong>Get notified</strong> when it goes live — no spam, just one email.</div>
+      <div class="notify-form" id="notifyForm">
+        <input
+          class="notify-input"
+          type="email"
+          id="notifyEmail"
+          placeholder="your@email.com"
+          onkeydown="if(event.key==='Enter')submitNotify()"
+          autocomplete="email"
+        >
+        <button class="notify-btn" onclick="submitNotify()">
+          <span>Notify Me</span>
+          <span>→</span>
+        </button>
+      </div>
+      <div class="notify-success" id="notifySuccess">
+        You're on the list! I'll email you the moment it launches.
+      </div>
+    </div>
+
+    <!-- Skills Strip -->
+    <div class="skills-strip">
+      <span class="skill-chip lit">BRD / FRD / SRS</span>
+      <span class="skill-chip lit">Agile · Scrum</span>
+      <span class="skill-chip lit">Jira & Confluence</span>
+      <span class="skill-chip">Figma & Miro</span>
+      <span class="skill-chip">Javascript Family</span>
+      <span class="skill-chip">BFSI-NBFC</span>
+      <span class="skill-chip">Stakeholder Mgmt</span>
+      <span class="skill-chip">UAT · Wireframing</span>
+      <span class="skill-chip lit">Power BI · SQL</span>
+      <span class="skill-chip">CBAP® Trained</span>
+      <span class="skill-chip">E-Commerce</span>
+      <span class="skill-chip">UML Diagrams</span>
+    </div>
+
+    <!-- Socials -->
+    <div class="socials">
+      <a class="soc-btn" href="https://www.linkedin.com/in/sagar-jangid/" target="_blank" rel="noopener">
+        <span class="soc-icon">💼</span>
+        <span>LinkedIn</span>
+      </a>
+      <a class="soc-btn" href="mailto:Sagarjangid.dev@gmail.com">
+        <span class="soc-icon">📧</span>
+        <span>Sagarjangid.dev@gmail.com</span>
+      </a>
+      <a class="soc-btn" href="tel:+919057127911">
+        <span class="soc-icon">📞</span>
+        <span>+91 9057127911</span>
+      </a>
+      <div class="soc-btn" onclick="copyLink()">
+        <span class="soc-icon">🔗</span>
+        <span>Copy Link</span>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- BOTTOM BAR -->
+  <footer class="bottombar">
+    <div class="bottombar-left">
+      © 2026 <span>sagarjangid.site</span> &nbsp;·&nbsp; Built with intention &nbsp;·&nbsp; <span>Jaipur, IN</span>
+    </div>
+    <div class="bottombar-right">
+      <a href="mailto:Sagarjangid.dev@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/sagar-jangid/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="tel:+919057127911">+91 9057127911</a>
+    </div>
+  </footer>
+
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+/* ═══════════════ CURSOR GLOW ═══════════════ */
+const glow = document.getElementById('cursorGlow');
+document.addEventListener('mousemove', e => {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top = e.clientY + 'px';
+});
+
+/* ═══════════════ PARTICLE CANVAS ═══════════════ */
+const canvas = document.getElementById('bgCanvas');
+const ctx = canvas.getContext('2d');
+let W, H, particles = [];
+
+function resize() {
+  W = canvas.width = window.innerWidth;
+  H = canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+class Particle {
+  constructor() { this.reset(); }
+  reset() {
+    this.x = Math.random() * W;
+    this.y = Math.random() * H;
+    this.size = Math.random() * 1.5 + 0.3;
+    this.speedX = (Math.random() - 0.5) * 0.3;
+    this.speedY = (Math.random() - 0.5) * 0.3;
+    this.opacity = Math.random() * 0.4 + 0.05;
+    const colors = ['108,95,255', '56,217,245', '169,143,255', '245,166,35'];
+    this.color = colors[Math.floor(Math.random() * colors.length)];
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if (this.x < -10 || this.x > W + 10 || this.y < -10 || this.y > H + 10) this.reset();
+  }
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(${this.color},${this.opacity})`;
+    ctx.fill();
+  }
+}
+
+// Init particles
+for (let i = 0; i < 120; i++) particles.push(new Particle());
+
+// Draw connections
+function drawConnections() {
+  for (let i = 0; i < particles.length; i++) {
+    for (let j = i + 1; j < particles.length; j++) {
+      const dx = particles[i].x - particles[j].x;
+      const dy = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx*dx + dy*dy);
+      if (dist < 100) {
+        ctx.beginPath();
+        ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.strokeStyle = `rgba(108,95,255,${0.06 * (1 - dist/100)})`;
+        ctx.lineWidth = 0.5;
+        ctx.stroke();
+      }
+    }
+  }
+}
+
+function animate() {
+  ctx.clearRect(0, 0, W, H);
+  particles.forEach(p => { p.update(); p.draw(); });
+  drawConnections();
+  requestAnimationFrame(animate);
+}
+animate();
+
+/* ═══════════════ COUNTDOWN ═══════════════ */
+// Set launch date — 30 days from now
+const launchDate = new Date();
+launchDate.setDate(launchDate.getDate() + 30);
+launchDate.setHours(0, 0, 0, 0);
+
+function pad(n) { return String(n).padStart(2, '0'); }
+
+function updateCountdown() {
+  const now = new Date();
+  const diff = launchDate - now;
+  if (diff <= 0) {
+    document.getElementById('cd-days').textContent = '00';
+    document.getElementById('cd-hours').textContent = '00';
+    document.getElementById('cd-mins').textContent = '00';
+    document.getElementById('cd-secs').textContent = '00';
+    return;
+  }
+  const days  = Math.floor(diff / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const mins  = Math.floor((diff % 3600000)  / 60000);
+  const secs  = Math.floor((diff % 60000)    / 1000);
+
+  const dEl = document.getElementById('cd-days');
+  const hEl = document.getElementById('cd-hours');
+  const mEl = document.getElementById('cd-mins');
+  const sEl = document.getElementById('cd-secs');
+
+  function update(el, val) {
+    const str = pad(val);
+    if (el.textContent !== str) {
+      el.textContent = str;
+      el.classList.add('pulse');
+      setTimeout(() => el.classList.remove('pulse'), 400);
+    }
+  }
+  update(dEl, days);
+  update(hEl, hours);
+  update(mEl, mins);
+  update(sEl, secs);
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+/* ═══════════════ NOTIFY FORM ═══════════════ */
+function submitNotify() {
+  const emailEl = document.getElementById('notifyEmail');
+  const email = emailEl.value.trim();
+  if (!email || !email.includes('@') || !email.includes('.')) {
+    emailEl.style.borderColor = '#f87171';
+    emailEl.focus();
+    setTimeout(() => emailEl.style.borderColor = '', 1200);
+    showToast('⚠️ Please enter a valid email address.');
+    return;
+  }
+  document.getElementById('notifyForm').style.display = 'none';
+  const succ = document.getElementById('notifySuccess');
+  succ.style.display = 'flex';
+  showToast('🎉 You\'re on the list! See you at launch.');
+
+  // Optional: send to backend/sheet
+  // fetch('YOUR_SHEET_URL', { method: 'POST', body: JSON.stringify({email}), mode: 'no-cors' });
+}
+
+/* ═══════════════ COPY LINK ═══════════════ */
+function copyLink() {
+  navigator.clipboard.writeText('https://www.sagarjangid.site').then(() => {
+    showToast('🔗 Link copied to clipboard!');
+  }).catch(() => {
+    showToast('🔗 sagarjangid.site');
+  });
+}
+
+/* ═══════════════ TOAST ═══════════════ */
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3200);
+}
+
+/* ═══════════════ SKILL CHIP RANDOM LIT ═══════════════ */
+const chips = document.querySelectorAll('.skill-chip:not(.lit)');
+setInterval(() => {
+  chips.forEach(c => c.classList.remove('lit'));
+  const rand = Math.floor(Math.random() * chips.length);
+  chips[rand].classList.add('lit');
+}, 1800);
+</script>
+</body>
+</html>
